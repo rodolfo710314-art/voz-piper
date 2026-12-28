@@ -44,10 +44,10 @@ Toma los tres valores de `scales` de `config.inference`. El segundo es duración
 - `content_security_policy.extension_pages` necesita `'wasm-unsafe-eval'`.
 - El `.wasm` y todo el código van dentro del paquete. El modelo es dato: puede ir dentro o bajarse después. Dentro, el paquete crece unos 56 MB, no hay descarga que falle y la voz queda lista en 1,5 s.
 - Si el modelo no está en git, haz que el empaquetado falle cuando falte el archivo.
-- `wasmPaths` como texto obliga a un `import()` dinámico, prohibido en un service worker. Con la forma de objeto funciona.
+- `wasmPaths` va como objeto. Escrito como texto, onnxruntime-web intenta una importación dinámica, y un service worker no la permite.
 - onnxruntime-web buscaba `window`: en el service worker se definió `globalThis.window = globalThis`.
 - Un service worker se duerme. Guarda el estado en `chrome.storage` y cuenta con volver a crear la sesión.
-- El audio viaja a la pestaña en base64, porque los mensajes no conservan un `ArrayBuffer`.
+- Los mensajes de Chrome no conservan un `ArrayBuffer`: convierte el audio en texto antes de mandarlo a la pestaña.
 
 ## Página web
 
