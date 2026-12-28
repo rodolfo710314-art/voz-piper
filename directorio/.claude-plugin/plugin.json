@@ -2,7 +2,7 @@
   "name": "voz-piper",
   "displayName": "Voz Piper",
   "version": "1.0.0",
-  "description": "Create, train and ship your own Piper text-to-speech voice, from a 15 second sample to the web, Chrome extensions, mobile, desktop or a server. / Crea, entrena y publica tu propia voz de Piper, de una muestra de 15 segundos a tu app.",
+  "description": "Create, train and ship a custom Piper text-to-speech voice for your project, from a 15 second sample to the web, Chrome extensions, mobile, desktop or a server. / Crea, entrena y publica con Piper una voz a la medida de tu proyecto, de una muestra de 15 segundos a tu app.",
   "author": {
     "name": "Rodolfo Gonzalez (RZStudio)"
   },
@@ -17,5 +17,7 @@
     "spanish",
     "offline",
     "colab"
-  ]
+  ],
+  "homepage": "https://github.com/rodolfo710314-art/voz-piper#readme",
+  "repository": "https://github.com/rodolfo710314-art/voz-piper"
 }

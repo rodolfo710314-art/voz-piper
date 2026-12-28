@@ -1,10 +1,10 @@
 ---
 name: voz-piper
-description: "Crea, entrena y publica una voz propia de Piper TTS (VITS, ONNX) y llévala a Web, extensión de Chrome, Android, iOS, escritorio o servidor. Cubre diseño de la voz, licencias, grabación, cuaderno de Google Colab, exportación, sherpa-onnx y código por plataforma. Úsala siempre que se hable de entrenar, afinar, clonar o cambiar una voz de Piper, de un .onnx de voz, de texto a voz sin internet o de darle voz a un personaje o app, aunque nadie diga «Piper»; también si una voz suena extranjera, plana o con pausas largas. Train, fine-tune and ship a custom Piper TTS voice: use it whenever someone wants an offline text-to-speech voice, a character voice, a voice .onnx file, sherpa-onnx or onnxruntime speech, or has a Piper voice that sounds foreign, flat or slow."
+description: "Crea, entrena y publica una voz a la medida con Piper TTS (VITS, ONNX) y llévala a Web, extensión de Chrome, Android, iOS, escritorio o servidor. Cubre diseño de la voz, licencias, grabación, cuaderno de Google Colab, exportación, sherpa-onnx y código por plataforma. Úsala siempre que se hable de entrenar, afinar, clonar o cambiar una voz de Piper, de un .onnx de voz, de texto a voz sin internet o de darle voz a un personaje o app, aunque nadie diga «Piper»; también si una voz suena extranjera, plana o con pausas largas. Train, fine-tune and ship a custom Piper TTS voice: use it whenever someone wants an offline text-to-speech voice, a character voice, a voice .onnx file, sherpa-onnx or onnxruntime speech, or has a Piper voice that sounds foreign, flat or slow."
 license: MIT
 ---
 
-# Voz propia con Piper
+# Una voz a la medida con Piper
 
 Un entrenamiento produce dos archivos, `voz.onnx` (unos 63 MB) y `voz.onnx.json`. Los mismos dos sirven en todas las plataformas. Lo que cambia en cada una es quién convierte el texto en sonidos y quién ejecuta el modelo.
 
