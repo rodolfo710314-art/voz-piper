@@ -31,6 +31,8 @@ Claude uses the guide to write the programs in your own project, and you see the
 
 The author also keeps a full edition with ready-made programs in the [same repository](https://github.com/rodolfo710314-art/voz-piper). It is separate, and this plugin does not use it.
 
+More detail: [Privacy](PRIVACY.md).
+
 ## Using voices responsibly
 
 Clone a real person only with their written permission. The skill tells Claude not to imitate public figures, dubbing actors or characters that belong to someone else. `references/licencias.md` explains the licenses of each piece. It is not legal advice.
@@ -67,7 +69,7 @@ Se escribió mientras se creaba la voz de un personaje alegre, con acento de Mé
 
 **Qué contiene esta edición**
 
-Es solo una guía, en texto. No trae programas, y por sí sola no corre, no baja y no envía nada. Claude la usa para escribir contigo los programas en tu proyecto, y los ves antes de correrlos. La muestra y las grabaciones se quedan en tu cuenta de Google. El cuaderno lleva la voz de muestra: no lo publiques.
+Es solo una guía, en texto. No trae programas, y por sí sola no corre, no baja y no envía nada. Claude la usa para escribir contigo los programas en tu proyecto, y los ves antes de correrlos. La muestra y las grabaciones se quedan en tu cuenta de Google. El cuaderno lleva la voz de muestra: no lo publiques. Más detalle: [Privacidad](PRIVACY.md#privacidad).
 
 El autor tiene una edición completa, con programas listos, en el [mismo repositorio](https://github.com/rodolfo710314-art/voz-piper). Va aparte, y este plugin no la usa.
 
