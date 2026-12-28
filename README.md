@@ -52,8 +52,9 @@ To test the scripts without a GPU: `python3 -B skills/voz-piper/scripts/comproba
 
 ## Credits
 
-- Idea, direction, voice design and listening tests: Rodolfo Gonzalez (RZStudio).
-- Written with Claude Opus 5.6, effort level "high".
+**Made by a person and an AI.** Rodolfo brought the idea, chose the character of the voice, listened at every step and decided when it was ready. Claude Opus 5.6 (effort level "high") wrote the programs and the guide, and corrected them with what Rodolfo found. RZStudio promotes this way of working and invites you to try it.
+
+- Author: Rodolfo Gonzalez (RZStudio).
 - It relies on Piper (GPL-3.0), Qwen3-TTS (Apache 2.0) and Whisper (MIT). None of their code is included here.
 
 This is an independent community project. It is not an official product of Anthropic or of the Piper project. License: MIT.
@@ -81,4 +82,6 @@ Se escribió mientras se entrenaba una voz real: un personaje alegre, con acento
 
 **Uso responsable.** Clona a una persona real solo con su permiso por escrito. No imites a figuras públicas, actores de doblaje ni personajes ajenos.
 
-**Créditos.** Idea, dirección, diseño de la voz y pruebas de oído: Rodolfo Gonzalez (RZStudio). Escrita con Claude Opus 5.6, configuración «Esfuerzo alto». Es un proyecto independiente de la comunidad, sin carácter oficial de Anthropic ni de Piper.
+**Hecho entre una persona y una IA.** Rodolfo puso la idea, eligió el carácter de la voz, la oyó en cada paso y decidió cuándo estaba lista. Claude Opus 5.6 («Esfuerzo alto») escribió los programas y la guía, y corrigió con lo que Rodolfo encontraba. RZStudio promueve esta forma de trabajar y te invita a probarla.
+
+Autor: Rodolfo Gonzalez (RZStudio). Es un proyecto independiente de la comunidad, sin carácter oficial de Anthropic ni de Piper.
