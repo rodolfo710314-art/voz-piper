@@ -6,6 +6,8 @@ A skill that helps Claude create, train and ship your own [Piper](https://github
 
 It was written while training a real voice: a cheerful Mexican Spanish character that reads aloud to students. That voice took 498 recorded sentences, 1,000 epochs and 7 to 9 hours on a free Google Colab T4. The skill is written in Spanish. Claude answers in your language.
 
+This is the full edition, with ready-made programs. The folder [`directorio`](directorio) holds a text-only edition, for Anthropic's plugin directory.
+
 ## What you can ask
 
 - "I want my own voice for my app, with the character I choose: calm, serious, playful. It has to work offline."
@@ -66,6 +68,8 @@ This is an independent community project. It is not an official product of Anthr
 Una Skill para que Claude te ayude a crear, entrenar y publicar tu propia voz de Piper. Empiezas con 10 a 20 segundos de una voz y terminas con dos archivos que hablan sin internet en la web, una extensión de Chrome, Android, iOS, escritorio o un servidor.
 
 Se escribió mientras se entrenaba una voz real: un personaje alegre, con acento de México, que lee en voz alta a estudiantes. Llevó 498 frases, 1.000 vueltas y de 7 a 9 horas en una T4 gratis de Google Colab.
+
+Esta es la edición completa, con programas listos. La carpeta [`directorio`](directorio) tiene una edición solo de texto, para el directorio de plugins de Anthropic.
 
 **Qué puedes pedir**
 
