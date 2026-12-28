@@ -41,7 +41,7 @@ Toma los tres valores de `scales` de `config.inference`. El segundo es duración
 
 ## Extensión de Chrome (Manifest V3)
 
-- `content_security_policy.extension_pages` necesita `'wasm-unsafe-eval'`.
+- `content_security_policy.extension_pages` debe permitir WebAssembly en `script-src`. El valor exacto está en la [documentación de Chrome](https://developer.chrome.com/docs/extensions/reference/manifest/content-security-policy).
 - El `.wasm` y todo el código van dentro del paquete. El modelo es dato: puede ir dentro o bajarse después. Dentro, el paquete crece unos 56 MB, no hay descarga que falle y la voz queda lista en 1,5 s.
 - Si el modelo no está en git, haz que el empaquetado falle cuando falte el archivo.
 - `wasmPaths` va como objeto. Escrito como texto, onnxruntime-web intenta una importación dinámica, y un service worker no la permite.
